@@ -1,0 +1,38 @@
+body {
+  margin: 0; /* quita el borde blanco por defecto */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero {
+  background-image: url("https://www.granadadigital.es/wp-content/uploads/2025/03/Panora%CC%81mica-15-03-scaled.jpg"); /* ruta desde el CSS */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #2f4f3a; /* respaldo si la foto no carga */
+
+  padding: 30vh 2rem; /* igual arriba y abajo: centra en vertical */
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero h1 {
+  margin: 0 0 1rem;
+  font-size: 3rem;
+}
+
+.hero p {
+  max-width: 60ch;
+  margin: 0 auto 2rem; /* centra la caja y separa del botón */
+  font-size: 1.2rem;
+  line-height: 1.5;
+}
+
+.boton {
+  display: inline-block; /* para que el relleno vertical funcione */
+  background-color: #e07a1f;
+  color: #ffffff;
+  padding: 0.9rem 2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
