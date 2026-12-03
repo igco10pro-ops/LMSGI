@@ -126,3 +126,64 @@ body {
     max-width: 100%;
     height: auto;
 }
+
+/* ===== ABOUT US ===== */
+
+/* Variable del fondo (si ya tienes un :root arriba, mete la línea ahí) */
+:root {
+    --about-bg: #f9f4f4;
+}
+
+/* Desplazamiento suave al pulsar "About" (opcional) */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Fondo y separación vertical */
+.about {
+    background-color: var(--about-bg);
+    color: #000000;
+    padding: 100px 20px;
+}
+
+/* Contenedor centrado: imagen y texto en fila */
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* Columna de la imagen */
+.about-image {
+    display: flex;
+    justify-content: center;
+}
+
+/* Imagen circular sin deformar */
+.about-img {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Columna del texto: ocupa el resto */
+.about-text {
+    flex: 1;
+    text-align: center;
+}
+
+/* Título */
+.about-title {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+/* Párrafo */
+.about-description {
+    line-height: 2;
+}
