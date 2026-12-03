@@ -1,0 +1,86 @@
+/* ========== VARIABLES ========== */
+:root {
+    --color-fondo: #3b141c;
+    --color-acento: #f3961c;
+    --color-texto: #ffffff;
+    --fuente-general: "Courier New", Courier, monospace;
+    --fuente-manuscrita: "Kaushan Script", cursive;
+    --ancho-maximo: 1300px;
+}
+
+/* ========== RESET ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========== GENERAL ========== */
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: var(--fuente-general);
+}
+/* ========== BARRA DE NAVEGACIÓN ========== */
+.navbar {
+    max-width: var(--ancho-maximo);
+    margin: 0 auto;
+    padding: 25px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--color-texto);
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-link {
+    color: var(--color-texto);
+    font-size: 1.1rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--color-acento);
+}
+.menu-items {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.menu-items > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.menu-item-img {
+    width: 100%;
+    max-width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
+.menu-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    color: var(--color-acento);
+}
